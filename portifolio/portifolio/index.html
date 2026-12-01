@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Santos | Portfólio</title>
+<meta name="description" content="Portfólio de Pedro Santos, estudante de Informática no IFMS Nova Andradina, apaixonado por eletrônica, IoT e computação.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#inicio">PS<span>.</span></a>
+  <nav id="nav" aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#atividades">Atividades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#feiras">Feiras</a>
+    <a href="#sites">Sites</a>
+    <a href="#contato">Habilidades e contato</a>
+  </nav>
+  <button id="theme" type="button" aria-label="Alternar tema claro e escuro">◐</button>
+  <button id="menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <h1>Pedro Santos</h1>
+    <p class="typed"><span id="typed">Técnico em Informática</span><i class="cursor"></i></p>
+    <blockquote>“Sic parvis magna”<small>A grandeza nasce de pequenos começos.</small></blockquote>
+    <div class="cta">
+      <a class="btn" href="#projetos">Ver projetos</a>
+      <a class="btn ghost" href="#contato">Contato</a>
+    </div>
+    <ul class="stats">
+      <li><b data-count="4">4</b>projetos</li>
+      <li><b data-count="4">4</b>feiras em 2026</li>
+      <li><b data-count="3">3</b>premiações</li>
+      <li><b data-count="2">2</b>credenciais</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap">
+    <h2>Sobre mim</h2>
+    <div class="about">
+      <div>
+        <p>Sou Pedro Santos, estudante do curso Técnico em Informática do Instituto Federal de Mato Grosso do Sul, Campus Nova Andradina. Entrei em 2024 e me formo em 2026.</p>
+        <p>Minha paixão está no ponto em que a computação encontra a eletrônica: programar algo e ver o resultado mexer no mundo físico. Fora das aulas, monto circuitos e testo ideias de IoT.</p>
+        <p>Quero cursar Engenharia Elétrica na UFMS. Meu lema, <em>sic parvis magna</em>, resume como eu trabalho: tudo grande começa pequeno.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Curso</dt><dd>Técnico em Informática</dd></div>
+        <div><dt>Instituição</dt><dd>IFMS, Campus Nova Andradina</dd></div>
+        <div><dt>Período</dt><dd>2024 a 2026</dd></div>
+        <div><dt>Próximo passo</dt><dd>Engenharia Elétrica na UFMS</dd></div>
+        <div><dt>Fora do código</dt><dd>Eletrônica e IoT</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="atividades">
+  <div class="wrap">
+    <h2>Atividades acadêmicas</h2>
+    <div class="acts">
+      <div><h3>Banco de Dados II</h3><p>Modelagem relacional e MySQL: DDL, DML, chaves primárias e estrangeiras, com estudo de caso de uma loja de jogos.</p></div>
+      <div><h3>Back-end com Express</h3><p>APIs REST com Express, Prisma e PostgreSQL, incluindo autenticação e CRUD de produtos e categorias.</p></div>
+      <div><h3>Front-end com React</h3><p>CRUD em React e Vite consumindo APIs REST, com tratamento de carregamento, erro e lista vazia.</p></div>
+      <div><h3>Dispositivos móveis</h3><p>Desenvolvimento com React Native e Expo, usando SQLite, câmera e mapas.</p></div>
+      <div><h3>Git e GitHub</h3><p>Repositórios com branches por funcionalidade, pull requests, revisão de código e trabalho colaborativo.</p></div>
+      <div><h3>Redes de Computadores</h3><p>Projetos de infraestrutura de rede com levantamento de requisitos e topologia híbrida, e laboratório de servidor DHCP em Debian.</p></div>
+      <div><h3>Segurança da Informação</h3><p>Footprinting, fingerprinting, engenharia social e esteganografia.</p></div>
+      <div><h3>Serviços de Internet</h3><p>Deploy de projetos no GitHub Pages, com link e tecnologias documentados em cada repositório.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <h2>Projetos</h2>
+    <div class="proj">
+      <article class="card feat">
+        <div class="in">
+          <h3>SOLARBOT</h3>
+          <p class="meta">Março de 2026 até dezembro de 2026 (previsto). Equipe de 3 pessoas.</p>
+          <p>Robô autônomo que limpa painéis solares sem encostar no vidro: um ventilador centrífugo tira a sujeira superficial e uma bomba pressurizadora lava toda a extensão do painel, o que evita arranhões. A proposta é ser um robô barato, eficiente e acessível, para uso residencial e industrial.</p>
+          <p>Um ESP8266 comanda relés, o driver de motor L298N e as bombas, e uma interface web permite controlar o robô pelo celular, sem subir no telhado.</p>
+          <p><strong>Minha participação:</strong> todas as frentes do projeto, da montagem eletrônica ao firmware em C++, da interface web à documentação. O SOLARBOT rendeu premiações e credenciais, veja em <a href="#feiras">Feiras e eventos</a>.</p>
+          <ul class="tags"><li>ESP8266</li><li>C++</li><li>Arduino IDE</li><li>Relés</li><li>L298N</li><li>Interface web</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="in">
+          <h3>Despertando Cientistas</h3>
+          <p>Ação educativa ligada ao SOLARBOT, com oficinas de energia solar para alunos do ensino fundamental.</p>
+          <ul class="tags"><li>Extensão</li><li>Energia solar</li><li>Divulgação científica</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="in">
+          <h3>API de blog de notícias</h3>
+          <p>API REST em Express para escritores, leitores e posts, com regras como limite de artigos por dia e de palavras por artigo. Feita em dupla, fiquei com os escritores e os leitores.</p>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>REST</li><li>Git</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="in">
+          <h3>App Correios</h3>
+          <p>Aplicativo mobile de rastreio de entregas para gestão postal, com banco SQLite, captura de foto pela câmera e mapa com coordenadas.</p>
+          <ul class="tags"><li>React Native</li><li>Expo</li><li>SQLite</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="feiras">
+  <div class="wrap">
+    <h2>Feiras e eventos</h2>
+    <div class="proj">
+      <article class="card">
+        <img src="assets/img/fecet.jpg" alt="Equipes segurando bandeiras no palco da FECET, em frente ao telão com o prêmio Destaque em Inovação" loading="lazy">
+        <div class="in"><span class="pr">Destaque em Inovação</span><h3>FECET 2026</h3><p>Reconhecimento na categoria Destaque em Inovação.</p></div>
+      </article>
+      <article class="card">
+        <img src="assets/img/mostra-nacional.jpg" alt="Projetos premiados na Mostratec-Liberato reunidos no palco da Mostra Nacional de Feiras de Ciências" loading="lazy">
+        <div class="in"><span class="pr">Credencial para a Mostra Nacional</span><h3>Mostratec-Liberato 2026</h3><p>De 26 a 30 de outubro, na categoria Engenharia Eletrônica, com credencial para a Mostra Nacional de Feiras de Ciências, em Brasília.</p></div>
+      </article>
+      <article class="card">
+        <img src="assets/img/fecinova.jpg" alt="Entrega de certificado e medalhas na premiação da FECINOVA, em Nova Andradina" loading="lazy">
+        <div class="in"><span class="pr">2º lugar em Engenharias</span><h3>FECINOVA 2026</h3><p>Artigo aceito e publicado, apresentado por mim na feira, com o segundo lugar na área de Engenharias.</p></div>
+      </article>
+      <article class="card">
+        <img src="assets/img/fetecms.jpg" alt="Palco da cerimônia de premiação da FETECMS com equipes erguendo bandeiras do IFMS" loading="lazy">
+        <div class="in"><span class="pr">Campeão em Engenharias</span><h3>FETECMS 2026</h3><p>Campeão da área de Engenharias na cerimônia de premiação.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="sites">
+  <div class="wrap">
+    <h2>Sites desenvolvidos</h2>
+    <div class="proj">
+      <article class="card">
+        <img src="assets/img/site-portfolio.jpg" alt="Página de NFTs em destaque com cabeçalho e três cards, em tema escuro" loading="lazy">
+        <div class="in">
+          <h3>Desafio Portfólio 1.0</h3>
+          <p>Página de NFTs em destaque com cabeçalho, cards e layout responsivo, criada a partir de um desafio do Frontend Mentor.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
+          <p class="links"><a class="btn" href="https://irrealsant.github.io/portfolio/" target="_blank" rel="noopener">Ver site</a> <a class="btn ghost" href="https://github.com/irrealsant/portfolio" target="_blank" rel="noopener">Repositório</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/img/site-express.jpg" alt="Página com o README do projeto express-hello-world" loading="lazy">
+        <div class="in">
+          <h3>express-hello-world</h3>
+          <p>Aplicação de exemplo em Express usada na atividade de deploy. A página publicada no GitHub Pages mostra o README com os passos de publicação.</p>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>GitHub Pages</li></ul>
+          <p class="links"><a class="btn" href="https://irrealsant.github.io/express-hello-world/" target="_blank" rel="noopener">Ver site</a> <a class="btn ghost" href="https://github.com/irrealsant/express-hello-world" target="_blank" rel="noopener">Repositório</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <h2>Habilidades e contato</h2>
+    <div class="skills">
+      <div><h3>Web</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul></div>
+      <div><h3>Back-end e dados</h3><ul class="tags"><li>Node.js e Express</li><li>SQL e MySQL</li><li>MongoDB</li><li>Prisma e PostgreSQL</li></ul></div>
+      <div><h3>Ferramentas e mobile</h3><ul class="tags"><li>Git e GitHub</li><li>Docker</li><li>React Native</li></ul></div>
+      <div><h3>Eletrônica e IoT</h3><ul class="tags"><li class="adv">Arduino e C++ <small>avançado</small></li><li class="adv">ESP8266 <small>avançado</small></li></ul></div>
+    </div>
+    <p class="note">Nível intermediário em todas as tecnologias, exceto onde indicado.</p>
+    <div class="contact">
+      <p>O melhor jeito de acompanhar meu trabalho e falar comigo é pelo GitHub.</p>
+      <a class="btn" href="https://github.com/irrealsant" target="_blank" rel="noopener">github.com/irrealsant</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Pedro Santos. Feito com HTML, CSS e JavaScript.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
